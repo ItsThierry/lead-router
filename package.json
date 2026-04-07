@@ -1,0 +1,20 @@
+{
+  "name": "lead-router",
+  "version": "1.0.0",
+  "description": "Round robin lead routing across multiple Close CRM organizations with duplicate detection",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": ["close-crm", "lead-routing", "round-robin", "crm-integration"],
+  "author": "Thierry <hello@itsthierry.com>",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "better-sqlite3": "^9.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "winston": "^3.11.0"
+  }
+}
